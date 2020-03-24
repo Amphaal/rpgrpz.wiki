@@ -1,0 +1,2 @@
+- Qt : activating hover detection on items slows the whole application :(
+- Qt : adding text based item in the scene slows the whole application :(
